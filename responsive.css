@@ -1,0 +1,53 @@
+/* Responsive styles */
+@media (max-width: 767px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .cake-cover {
+    margin-top: 30px;
+  }
+
+  .message {
+    margin-top: 100px;
+    font-size: 14px;
+  }
+
+  .balloon-border {
+    width: 100%;
+    height: auto;
+  }
+
+  .balloons h2 {
+    font-size: 30px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .cake-cover {
+    margin-top: 40px;
+  }
+
+  .message {
+    margin-top: 150px;
+  }
+
+  .balloons h2 {
+    font-size: 40px;
+  }
+}
+
+/* Fix audio control responsiveness */
+.song {
+  width: 80%;
+  max-width: 300px;
+  margin: 10px auto;
+  display: block;
+}
+
+/* Make sure images don't overflow */
+img {
+  max-width: 100%;
+  height: auto;
+}
